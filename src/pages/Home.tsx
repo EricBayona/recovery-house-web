@@ -14,7 +14,7 @@ function Home() {
     <main>
       <section className="relative min-h-[75vh] overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/services/hero.jpg"
+          src="/services/hero2.jpg"
           alt="Recuperacion deportiva"
           className="absolute inset-0 h-full w-full object-cover object-[60%_center]"
         />

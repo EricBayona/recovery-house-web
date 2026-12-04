@@ -5,6 +5,7 @@ export type Service = {
   duration: number;
   price: number;
   image: string;
+  imagePosition?: string;
   longDescription: string;
   benefits: string[];
   idealFor: string;
@@ -17,8 +18,9 @@ export const services: Service[] = [
     name: "Recovery Express",
     description: "Una herramienta para una necesidad concreta.",
     duration: 30,
-    price: 10000,
+    price: 12000,
     image: "/services/recovery-express.jpg",
+    imagePosition: "object-top",
     longDescription:
       "Una sesión breve y enfocada en una necesidad concreta. El profesional selecciona la herramienta más adecuada según el objetivo de la sesión.",
     benefits: [
@@ -35,8 +37,8 @@ export const services: Service[] = [
     name: "Recovery Deportivo",
     description: "Dos herramientas para necesidades complementarias.",
     duration: 45,
-    price: 15000,
-    image: "/services/recovery-deportivo.jpg",
+    price: 18000,
+    image: "/services/recovery-deportivo.jpeg",
     longDescription:
       "Una sesión que combina dos herramientas para abordar necesidades complementarias dentro de una estrategia de recuperación deportiva.",
     benefits: [
@@ -53,8 +55,8 @@ export const services: Service[] = [
     name: "Recovery Completo",
     description: "Tres etapas para una experiencia completa.",
     duration: 60,
-    price: 20000,
-    image: "/services/recovery-completo.jpg",
+    price: 22000,
+    image: "/services/recovery-completo.jpeg",
     longDescription:
       "Una experiencia de 60 minutos que combina tres etapas de recuperación: sauna, Cold Tub y Boots.",
     benefits: [
@@ -71,8 +73,8 @@ export const services: Service[] = [
     name: "Recovery Relax",
     description: "Una experiencia pensada para relajarse y desconectar.",
     duration: 60,
-    price: 16000,
-    image: "/services/recovery-relax.jpg",
+    price: 20000,
+    image: "/services/relax.jpeg",
     longDescription:
       "Una experiencia de bienestar que combina sauna, Boots y Boss Calm en un espacio pensado para relajarse y bajar el ritmo.",
     benefits: [
@@ -104,4 +106,22 @@ export const services: Service[] = [
       "Deportistas que necesitan una sesión adaptada a su situación particular.",
     tools: ["Combinación personalizada"],
   },
+ {
+  id: 6,
+  name: "Recovery Focal",
+  description: "Bienestar localizado y recuperación complementaria.",
+  duration: 0,
+  price: 0,
+  image: "/services/recovery-focal.jpg",
+  longDescription:
+    "Una experiencia de bienestar localizado que puede incluir Boss Heat® en la zona lumbar o Boss Revive® en hombro, rodilla o codo. También puede combinarse con Boots o sauna según la necesidad y el circuito elegido.",
+  benefits: [
+    "Aplicación localizada en zona lumbar, hombro, rodilla o codo",
+    "Opción de complementar la sesión con Boots o sauna",
+    "Propuesta adaptable a las preferencias de cada persona",
+  ],
+  idealFor:
+    "Personas que buscan sumar una experiencia de bienestar localizado a su sesión de recuperación.",
+  tools: ["Boss Heat®", "Boss Revive®", "Boots", "Sauna"],
+},
 ];
